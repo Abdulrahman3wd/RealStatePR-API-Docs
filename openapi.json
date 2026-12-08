@@ -8646,7 +8646,8 @@
           "InPerson",
           "PhoneCall",
           "VideoCall"
-        ]
+        ],
+        "type": "string"
       },
       "AppointmentResponse": {
         "required": [
@@ -8749,7 +8750,8 @@
           "Cancelled",
           "Rejected",
           "NoShow"
-        ]
+        ],
+        "type": "string"
       },
       "AssignLeadRequest": {
         "type": "object",
@@ -9914,7 +9916,8 @@
           "Completed",
           "Cancelled",
           "Skipped"
-        ]
+        ],
+        "type": "string"
       },
       "FollowUpActivityType": {
         "enum": [
@@ -9926,7 +9929,8 @@
           "AppointmentReview",
           "InternalNote",
           "Task"
-        ]
+        ],
+        "type": "string"
       },
       "ForgotPasswordRequestDto": {
         "type": "object",
@@ -9949,7 +9953,8 @@
           "Referral",
           "SocialMedia",
           "Other"
-        ]
+        ],
+        "type": "string"
       },
       "InquiryStatus": {
         "enum": [
@@ -9960,6 +9965,10 @@
           "Spam",
           "Cancelled",
           null
+        ],
+        "type": [
+          "null",
+          "string"
         ]
       },
       "LeadActivityResponse": {
@@ -10168,7 +10177,8 @@
           "Normal",
           "High",
           "Urgent"
-        ]
+        ],
+        "type": "string"
       },
       "LeadStatus": {
         "enum": [
@@ -10180,7 +10190,8 @@
           "Lost",
           "Disqualified",
           "Archived"
-        ]
+        ],
+        "type": "string"
       },
       "LeadSummaryResponse": {
         "required": [
@@ -10251,14 +10262,16 @@
         "enum": [
           "Sale",
           "Rent"
-        ]
+        ],
+        "type": "string"
       },
       "ListingStatus": {
         "enum": [
           "Available",
           "Sold",
           "Rented"
-        ]
+        ],
+        "type": "string"
       },
       "LoginRequestDto": {
         "required": [
@@ -10312,14 +10325,16 @@
         "enum": [
           "SquareMeter",
           "SquareFoot"
-        ]
+        ],
+        "type": "string"
       },
       "NotificationChannel": {
         "enum": [
           "InApp",
           "Email",
           "Push"
-        ]
+        ],
+        "type": "string"
       },
       "NotificationDeliveryStatus": {
         "enum": [
@@ -10327,7 +10342,8 @@
           "Sent",
           "Failed",
           "Suppressed"
-        ]
+        ],
+        "type": "string"
       },
       "NotificationDetailsDto": {
         "required": [
@@ -10500,7 +10516,8 @@
           "FollowUpReminder",
           "OfferStatusChanged",
           "OfferReceived"
-        ]
+        ],
+        "type": "string"
       },
       "OfferActivityRecordDto": {
         "required": [
@@ -10723,6 +10740,10 @@
           "Withdrawn",
           "Expired",
           null
+        ],
+        "type": [
+          "null",
+          "string"
         ]
       },
       "OfferStatusHistoryResponse": {
@@ -11333,7 +11354,8 @@
           "Installment",
           "Rent",
           "Fee"
-        ]
+        ],
+        "type": "string"
       },
       "PaymentResponse": {
         "required": [
@@ -11453,7 +11475,8 @@
           "Cancelled",
           "PartiallyRefunded",
           "Refunded"
-        ]
+        ],
+        "type": "string"
       },
       "PaymentType": {
         "enum": [
@@ -11461,7 +11484,8 @@
           "BankTransfer",
           "Wallet",
           "Cash"
-        ]
+        ],
+        "type": "string"
       },
       "ProblemDetails": {
         "type": "object",
@@ -12324,6 +12348,10 @@
           "Suspended",
           "Archived",
           null
+        ],
+        "type": [
+          "null",
+          "string"
         ]
       },
       "RefreshTokenRequestDto": {
@@ -12439,6 +12467,10 @@
           "Monthly",
           "Yearly",
           null
+        ],
+        "type": [
+          "null",
+          "string"
         ]
       },
       "ReOrderPropertyMediaRequest": {
@@ -12773,14 +12805,16 @@
           "PaymentReceipt",
           "InspectionReport",
           "Other"
-        ]
+        ],
+        "type": "string"
       },
       "TransactionSortBy": {
         "enum": [
           "CreatedAtUtc",
           "Amount",
           "CompletedAtUtc"
-        ]
+        ],
+        "type": "string"
       },
       "TransactionStatus": {
         "enum": [
@@ -12790,6 +12824,10 @@
           "Completed",
           "Cancelled",
           null
+        ],
+        "type": [
+          "null",
+          "string"
         ]
       },
       "UpdateLeadStatusRequest": {
